@@ -58,6 +58,7 @@
         <DCC_F>false</DCC_F>
         <VerInfo_Locale>2052</VerInfo_Locale>
         <SanitizedProjectName>BaiduTranslate</SanitizedProjectName>
+        <Icon>AppIcon.ico</Icon>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_Win32)'!=''">
         <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>

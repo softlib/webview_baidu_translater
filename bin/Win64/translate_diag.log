@@ -1,0 +1,151 @@
+2026-12-21 15:35:01.280 | CheckPageReady url=about:blank
+2026-12-21 15:35:02.082 | Page READY
+2026-12-21 15:35:02.090 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch
+2026-12-21 15:35:04.475 | NavigationCompleted source=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-21 16:19:11.806 | CheckPageReady url=about:blank
+2026-12-21 16:19:13.490 | Page READY
+2026-12-21 16:19:13.500 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-21 16:19:13.508 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-21 16:19:14.011 | NavigationCompleted source=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-21 16:19:47.007 | ==== StartTranslation chunks=9 limit=1000 ====
+2026-12-21 16:19:47.014 | TranslateNext chunk=1 len=342 -> focus editor
+2026-12-21 16:19:47.021 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:47.027 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:47.035 | Inject line 1/1 len=342
+2026-12-21 16:19:47.055 | All 1 lines inserted -> start polling
+2026-12-21 16:19:48.065 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio 是一套专为 Del
+2026-12-21 16:19:48.268 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋
+2026-12-21 16:19:48.472 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋
+2026-12-21 16:19:48.690 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋
+2026-12-21 16:19:48.886 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋
+2026-12-21 16:19:49.085 | Chunk 1 result=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋予 Windows 
+2026-12-21 16:19:49.488 | TranslateNext chunk=2 -> no letter/digit, keep original: ?
+2026-12-21 16:19:49.903 | TranslateNext chunk=3 len=16 -> focus editor
+2026-12-21 16:19:49.909 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:49.917 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:49.924 | Inject line 1/1 len=16
+2026-12-21 16:19:49.944 | All 1 lines inserted -> start polling
+2026-12-21 16:19:50.148 | Poll srcLines=1 outLines=1 src=? Kluczowe cechy out=CWStudio 是一套专为 Delphi 环境设计的现代高品质 VCL 组件集合，旨在为桌面应用赋
+2026-12-21 16:19:51.574 | Poll srcLines=1 outLines=1 src=? Kluczowe cechy out=关键特性
+2026-12-21 16:19:51.771 | Chunk 3 result=关键特性
+2026-12-21 16:19:52.186 | TranslateNext chunk=4 len=119 -> focus editor
+2026-12-21 16:19:52.192 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:52.200 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:52.207 | Inject line 1/1 len=119
+2026-12-21 16:19:52.215 | All 1 lines inserted -> start polling
+2026-12-21 16:19:52.417 | Poll srcLines=1 outLines=1 src=Wygl?d Windows 11 / WinUI 3 —  out=关键特性
+2026-12-21 16:19:53.831 | Poll srcLines=1 outLines=1 src=Wygl?d Windows 11 / WinUI 3 —  out=Windows 11 / WinUI
+2026-12-21 16:19:54.044 | Poll srcLines=1 outLines=1 src=Wygl?d Windows 11 / WinUI 3 —  out=Windows 11 / WinUI 3的外观——所有组件均采用统一且符合微软最新设计规范的风格化处
+2026-12-21 16:19:54.244 | Chunk 4 result=Windows 11 / WinUI 3的外观——所有组件均采用统一且符合微软最新设计规范的风格化处理。
+2026-12-21 16:19:54.645 | TranslateNext chunk=5 len=86 -> focus editor
+2026-12-21 16:19:54.653 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:54.660 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:54.667 | Inject line 1/1 len=86
+2026-12-21 16:19:54.678 | All 1 lines inserted -> start polling
+2026-12-21 16:19:54.875 | Poll srcLines=1 outLines=1 src=Pe?na obs?uga motywów Light /  out=Windows 11 / WinUI 3的外观——所有组件均采用统一且符合微软最新设计规范的风格化处
+2026-12-21 16:19:56.101 | Poll srcLines=1 outLines=1 src=Pe?na obs?uga motywów Light /  out=
+2026-12-21 16:19:56.300 | Poll srcLines=1 outLines=1 src=Pe?na obs?uga motywów Light /  out=完全支持Light / Dark主题，并与系统主题自动同步。
+2026-12-21 16:19:56.515 | Chunk 5 result=完全支持Light / Dark主题，并与系统主题自动同步。
+2026-12-21 16:19:56.929 | TranslateNext chunk=6 len=75 -> focus editor
+2026-12-21 16:19:56.936 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:56.942 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:56.949 | Inject line 1/1 len=75
+2026-12-21 16:19:56.958 | All 1 lines inserted -> start polling
+2026-12-21 16:19:57.160 | Poll srcLines=1 outLines=1 src=Renderowanie GDI+ — g?adkie kr out=完全支持Light / Dark主题，并与系统主题自动同步。
+2026-12-21 16:19:57.563 | Poll srcLines=1 outLines=1 src=Renderowanie GDI+ — g?adkie kr out=GDI+ 渲染 — 光滑边缘、反对斜线、圆角。
+2026-12-21 16:19:57.772 | Chunk 6 result=GDI+ 渲染 — 光滑边缘、反对斜线、圆角。
+2026-12-21 16:19:58.186 | TranslateNext chunk=7 len=66 -> focus editor
+2026-12-21 16:19:58.192 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:58.199 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:58.205 | Inject line 1/1 len=66
+2026-12-21 16:19:58.211 | All 1 lines inserted -> start polling
+2026-12-21 16:19:58.419 | Poll srcLines=1 outLines=1 src=Wydajno?? — buforowanie podwój out=GDI+ 渲染 — 光滑边缘、反对斜线、圆角。
+2026-12-21 16:19:58.818 | Poll srcLines=1 outLines=1 src=Wydajno?? — buforowanie podwój out=性能 - 双缓冲，无闪烁，流畅的动画。
+2026-12-21 16:19:59.018 | Chunk 7 result=性能 - 双缓冲，无闪烁，流畅的动画。
+2026-12-21 16:19:59.432 | TranslateNext chunk=8 len=65 -> focus editor
+2026-12-21 16:19:59.437 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:19:59.443 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:19:59.449 | Inject line 1/1 len=65
+2026-12-21 16:19:59.457 | All 1 lines inserted -> start polling
+2026-12-21 16:19:59.664 | Poll srcLines=1 outLines=1 src=DPI-aware — komponenty poprawn out=性能 - 双缓冲，无闪烁，流畅的动画。
+2026-12-21 16:20:00.077 | Poll srcLines=1 outLines=1 src=DPI-aware — komponenty poprawn out=DPI-aware - 组件可在 HiDPI 显示器上正确扩展。
+2026-12-21 16:20:00.277 | Chunk 8 result=DPI-aware - 组件可在 HiDPI 显示器上正确扩展。
+2026-12-21 16:20:00.674 | TranslateNext chunk=9 len=87 -> focus editor
+2026-12-21 16:20:00.681 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:20:00.687 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:20:00.694 | Inject line 1/1 len=87
+2026-12-21 16:20:00.703 | All 1 lines inserted -> start polling
+2026-12-21 16:20:00.921 | Poll srcLines=1 outLines=1 src=Open Source — ca?kowicie darmo out=DPI-aware - 组件可在 HiDPI 显示器上正确扩展。
+2026-12-21 16:20:01.319 | Poll srcLines=1 outLines=1 src=Open Source — ca?kowicie darmo out=开源 - 完全免费用于商业和非商业项目。
+2026-12-21 16:20:01.520 | Chunk 9 result=开源 - 完全免费用于商业和非商业项目。
+2026-12-21 16:20:01.526 | FinishTranslation: OK validChunks=9
+2026-12-21 16:20:14.849 | Whole-mode: 8 newlines encoded as SLNBK
+2026-12-21 16:20:14.855 | ==== StartTranslation chunks=1 limit=1000 ====
+2026-12-21 16:20:14.862 | TranslateNext chunk=1 len=913 -> focus editor
+2026-12-21 16:20:14.868 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-21 16:20:14.875 | CDP Ctrl+A OK -> insert line 1
+2026-12-21 16:20:14.881 | Inject line 1/1 len=913
+2026-12-21 16:20:14.897 | All 1 lines inserted -> start polling
+2026-12-21 16:20:15.096 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=开源 - 完全免费用于商业和非商业项目。
+2026-12-21 16:20:15.512 | Poll srcLines=1 outLines=1 src=CWStudio to zestaw nowoczesnyc out=CWStudio是一组用于Delphi环境的现代高质量VCL组件，旨在使桌面应用程序看起来像Wind
+2026-12-21 16:20:15.711 | Chunk 1 result=CWStudio是一组用于Delphi环境的现代高质量VCL组件，旨在使桌面应用程序看起来像Windows 11 / W
+2026-12-21 16:20:15.718 | Marker restore: expected=8 found=8
+2026-12-21 16:20:15.724 | FinishTranslation: OK validChunks=1
+2026-12-23 09:03:44.882 | CheckPageReady url=about:blank
+2026-12-23 09:03:45.991 | Page READY
+2026-12-23 09:03:46.008 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-23 09:03:46.746 | NavigationCompleted source=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-23 09:03:57.890 | ==== StartTranslation chunks=1 limit=1000 ====
+2026-12-23 09:03:57.897 | TranslateNext chunk=1 len=120 -> focus editor
+2026-12-23 09:03:57.904 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-23 09:03:57.911 | CDP Ctrl+A OK -> insert line 1
+2026-12-23 09:03:57.918 | Inject line 1/1 len=120
+2026-12-23 09:03:57.935 | All 1 lines inserted -> start polling
+2026-12-23 09:03:59.171 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧的选择高亮正常，但图像侧的覆盖层始终未显示。我将检查覆盖层路径以查明
+2026-12-23 09:03:59.357 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧的选择高亮正常，但图像侧的覆盖层始终未显示。我将检查覆盖层路径以查明原因。
+2026-12-23 09:03:59.567 | Chunk 1 result=文本侧的选择高亮正常，但图像侧的覆盖层始终未显示。我将检查覆盖层路径以查明原因。
+2026-12-23 09:03:59.575 | FinishTranslation: OK validChunks=1
+2026-12-23 09:05:08.086 | ==== StartTranslation chunks=2 limit=1000 ====
+2026-12-23 09:05:08.093 | TranslateNext chunk=1 len=120 -> focus editor
+2026-12-23 09:05:08.100 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-23 09:05:08.108 | CDP Ctrl+A OK -> insert line 1
+2026-12-23 09:05:08.114 | Inject line 1/1 len=120
+2026-12-23 09:05:08.131 | All 1 lines inserted -> start polling
+2026-12-23 09:05:08.332 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧的选择高亮正常，但图像侧的覆盖层始终未显示。我将检查覆盖层路径以查明原因。
+2026-12-23 09:05:09.749 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧的选择高亮显示正常，但图像侧的覆盖层始终未出现。我将检查覆盖层路径
+2026-12-23 09:05:09.970 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧的选择高亮显示正常，但图像侧的覆盖层始终未出现。我将检查覆盖层路径以查明原因。
+2026-12-23 09:05:10.164 | Chunk 1 result=文本侧的选择高亮显示正常，但图像侧的覆盖层始终未出现。我将检查覆盖层路径以查明原因。
+2026-12-23 09:05:10.568 | TranslateNext chunk=2 len=218 -> focus editor
+2026-12-23 09:05:10.576 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-23 09:05:10.582 | CDP Ctrl+A OK -> insert line 1
+2026-12-23 09:05:10.590 | Inject line 1/1 len=218
+2026-12-23 09:05:10.600 | All 1 lines inserted -> start polling
+2026-12-23 09:05:10.796 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=文本侧的选择高亮显示正常，但图像侧的覆盖层始终未出现。我将检查覆盖层路径以查明原因。
+2026-12-23 09:05:12.220 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=发现文本端的bug：Canvas.TextOut仍在
+2026-12-23 09:05:12.420 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=发现文本端的bug：Canvas.TextOut仍在使用绿色选择画笔，导致
+2026-12-23 09:05:12.637 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=发现文本端的bug：Canvas.TextOut仍在使用绿色选择画笔，导致每个字符无论是否被选中都会
+2026-12-23 09:05:12.837 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=发现文本端的bug：Canvas.TextOut仍在使用绿色选择画笔，导致每个字符无论是否被选中都会
+2026-12-23 09:05:13.038 | Chunk 2 result=发现文本端的bug：Canvas.TextOut仍在使用绿色选择画笔，导致每个字符无论是否被选中都会显示绿色背景。我将在
+2026-12-23 09:05:13.046 | FinishTranslation: OK validChunks=2
+2026-12-23 13:48:08.323 | NavigationCompleted source=about:blank
+2026-12-23 13:52:59.826 | CheckPageReady url=about:blank
+2026-12-23 13:53:01.040 | Page READY
+2026-12-23 13:53:01.057 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-23 13:53:01.864 | NavigationCompleted source=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-23 13:53:13.810 | ==== StartTranslation chunks=2 limit=1000 ====
+2026-12-23 13:53:13.819 | TranslateNext chunk=1 len=120 -> focus editor
+2026-12-23 13:53:13.826 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-23 13:53:13.833 | CDP Ctrl+A OK -> insert line 1
+2026-12-23 13:53:13.842 | Inject line 1/1 len=120
+2026-12-23 13:53:13.858 | All 1 lines inserted -> start polling
+2026-12-23 13:53:15.313 | Poll srcLines=1 outLines=1 src=The text-side selection highli out=文本侧选择突出显示，但图像侧覆盖永远不会出现。我将检查覆盖路径以找出原因。
+2026-12-23 13:53:15.492 | Chunk 1 result=文本侧选择突出显示，但图像侧覆盖永远不会出现。我将检查覆盖路径以找出原因。
+2026-12-23 13:53:15.894 | TranslateNext chunk=2 len=218 -> focus editor
+2026-12-23 13:53:15.903 | Focus OK -> split into 1 lines -> Ctrl+A keydown
+2026-12-23 13:53:15.909 | CDP Ctrl+A OK -> insert line 1
+2026-12-23 13:53:15.916 | Inject line 1/1 len=218
+2026-12-23 13:53:15.934 | All 1 lines inserted -> start polling
+2026-12-23 13:53:16.140 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=文本侧选择突出显示，但图像侧覆盖永远不会出现。我将检查覆盖路径以找出原因。
+2026-12-23 13:53:16.556 | Poll srcLines=1 outLines=1 src=Found the text-side bug: Canva out=发现文本侧错误：Canvas。TextOut仍在使用绿色选择画笔，因此无论选择什么，每个角色都有一个
+2026-12-23 13:53:16.756 | Chunk 2 result=发现文本侧错误：Canvas。TextOut仍在使用绿色选择画笔，因此无论选择什么，每个角色都有一个绿色背景。我将在绘制
+2026-12-23 13:53:16.763 | FinishTranslation: OK validChunks=2

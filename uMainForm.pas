@@ -146,6 +146,14 @@ const
 
 procedure TfrmMain.FormCreate(Sender: TObject);
 begin
+  // VCL 的 Application.Icon 按名称 "MAINICON" 加载图标，只提供数字 ID 1 时
+  // 标题栏与任务栏会退回 Delphi 默认图标；这里显式加载命名为 MAINICON 的资源。
+  if FindResource(HInstance, 'MAINICON', RT_GROUP_ICON) <> 0 then
+  begin
+    Application.Icon.LoadFromResourceName(HInstance, 'MAINICON');
+    Icon.LoadFromResourceName(HInstance, 'MAINICON');
+  end;
+
   FPageReady := False;
   FBrowserCreated := False;
   FInitTries := 0;
@@ -198,6 +206,13 @@ end;
 
 procedure TfrmMain.FormShow(Sender: TObject);
 begin
+  // 强制刷新标题栏大小图标，避免 Windows 沿用窗口类默认图标
+  if HandleAllocated and (Icon.Handle <> 0) then
+  begin
+    SendMessage(Handle, WM_SETICON, ICON_SMALL, LPARAM(Icon.Handle));
+    SendMessage(Handle, WM_SETICON, ICON_BIG, LPARAM(Icon.Handle));
+  end;
+
   if GlobalWebView2Loader.InitializationError then
   begin
     SetStatus('WebView2 初始化失败: ' + string(GlobalWebView2Loader.ErrorMessage));

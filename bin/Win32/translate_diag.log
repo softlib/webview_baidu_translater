@@ -1,0 +1,7 @@
+2026-12-23 13:48:58.994 | CheckPageReady url=about:blank
+2026-12-23 13:48:59.797 | Page READY
+2026-12-23 13:48:59.804 | CheckPageReady url=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch
+2026-12-23 13:49:02.194 | NavigationCompleted source=https://fanyi.baidu.com/mtpe-individual/transText?ext_channel=DuSearch#/
+2026-12-23 13:52:14.312 | NavigationCompleted source=about:blank
+2026-12-23 13:52:20.785 | Fallback navigate to Baidu page (still about:blank)
+2026-12-23 13:52:20.915 | NavigationCompleted source=about:blank

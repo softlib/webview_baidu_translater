@@ -62,6 +62,23 @@ build.bat
 > 工程采用 `UseInternalLoader = True`（WebView4Delphi 内置 WebView2 加载器），
 > 不需要随程序附带 `WebView2Loader.dll`。根目录 `bin64\WebView2Loader.dll` 仅作为备选保留。
 
+### 应用图标
+
+程序与窗口使用 `AppIcon.ico`：百度蓝圆角底 + 白色「译」字 + 右下角青色实时圆点，
+包含 16/24/32/48/64/128 六种尺寸。资源由 `AppIcon.rc` 以名称 `MAINICON` 定义，
+经 `BaiduTranslate.dpr` 中的 `{$R AppIcon.res}` 链接，并由 `TfrmMain.FormCreate`
+显式加载到 `Application.Icon` 与窗体 `Icon`（FormShow 中通过 `WM_SETICON` 刷新标题栏）。
+注意：VCL 默认按名称 `MAINICON` 查找图标，仅使用数字 ID `1` 会导致标题栏显示 Delphi 默认图标。
+
+若替换了 `AppIcon.ico`，需重新编译资源（注意老版 `brcc32` 可能报 `Allocate failed`，
+请使用 Delphi 自带的 `cgrc.exe`）：
+
+```bat
+"C:\Program Files (x86)\Embarcadero\Studio\22.0\bin\cgrc.exe" -r -foAppIcon.res AppIcon.rc
+```
+
+之后重新执行 `build.bat` 即可。
+
 ## 四、使用方法
 
 1. 启动后，底部网页会加载百度翻译页面，状态栏显示"页面已就绪"即可开始翻译；
